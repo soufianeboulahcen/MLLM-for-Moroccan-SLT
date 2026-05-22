@@ -1,0 +1,10 @@
+{
+  "dev":  {"n_clips": 430, "n_oov_in_nn_lookup": 0,
+           "nn_dtw_mean": 0.8647, "nn_dtw_median": 0.7724,
+           "mean_dtw_mean": 0.8148, "mean_dtw_median": 0.7752,
+           "rand_dtw_mean": 0.9744, "rand_dtw_median": 0.9115},
+  "test": {"n_clips": 112, "n_oov_in_nn_lookup": 0,
+           "nn_dtw_mean": 0.7817, "nn_dtw_median": 0.7188,
+           "mean_dtw_mean": 0.8682, "mean_dtw_median": 0.8288,
+           "rand_dtw_mean": 0.9620, "rand_dtw_median": 0.9568}
+}
